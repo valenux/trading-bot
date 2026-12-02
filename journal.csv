@@ -47,3 +47,6 @@ time,symbol,action,amount_usd,price,rule,ai_score,reason
 2026-11-27T23:39:20+00:00,SPYM,HOLD,0.0,85.75,SELL,0.0,tendance baissière (prix ou SMA rapide sous SMA lente)
 2026-11-27T23:39:22+00:00,SCHD,HOLD,0.0,35.67,BUY,0.05,"tendance haussière, RSI non suracheté"
 2026-11-27T23:39:22+00:00,QQQM,HOLD,0.0,268.05,SELL,0.0,tendance baissière (prix ou SMA rapide sous SMA lente)
+2026-12-02T15:19:00+00:00,SPYM,HOLD,0.0,86.93,HOLD,0.0,pas de signal clair
+2026-12-02T15:19:02+00:00,SCHD,HOLD,0.0,35.66,BUY,0.1,"tendance haussière, RSI non suracheté"
+2026-12-02T15:19:02+00:00,QQQM,HOLD,0.0,273.62,SELL,0.0,tendance baissière (prix ou SMA rapide sous SMA lente)
