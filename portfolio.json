@@ -14,8 +14,8 @@
     "start_price": 86.30000305175781,
     "start_day": "2026-11-05"
   },
-  "last_equity": 99.40118705803036,
-  "last_run_day": "2026-12-04",
+  "last_equity": 99.06917418584965,
+  "last_run_day": "2026-12-07",
   "history": [
     {
       "day": "2026-11-05",
@@ -111,11 +111,16 @@
       "day": "2026-12-04",
       "equity": 99.4,
       "benchmark": 99.32
+    },
+    {
+      "day": "2026-12-07",
+      "equity": 99.07,
+      "benchmark": 98.38
     }
   ],
   "last_prices": {
-    "SPYM": 85.71,
-    "SCHD": 35.71,
-    "QQQM": 269.52
+    "SPYM": 84.9,
+    "SCHD": 35.47,
+    "QQQM": 265.27
   }
 }
