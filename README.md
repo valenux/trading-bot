@@ -3,15 +3,15 @@
 <!-- RAPPORT:DEBUT -->
 ## 📊 Rapport
 
-_Mis à jour le 2026-12-17 · portefeuille fictif de départ : 100.00 $_
+_Mis à jour le 2026-12-18 · portefeuille fictif de départ : 100.00 $_
 
 ![Évolution du portefeuille](rapport/evolution.svg)
 
 | | Valeur | Rendement |
 |---|---:|---:|
-| **Robot** | 96.49 $ | -3.51% |
-| Acheter et garder (SPYM) | 97.50 $ | -2.50% |
-| **Écart** | -1.01 $ | |
+| **Robot** | 97.33 $ | -2.67% |
+| Acheter et garder (SPYM) | 99.13 $ | -0.87% |
+| **Écart** | -1.80 $ | |
 
 Liquidités : 50.00 $ · Frais simulés payés : 1.00 $
 
