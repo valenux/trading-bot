@@ -3,28 +3,30 @@
 <!-- RAPPORT:DEBUT -->
 ## 📊 Rapport
 
-_Mis à jour le 2026-12-23 · portefeuille fictif de départ : 100.00 $_
+_Mis à jour le 2026-12-24 · portefeuille fictif de départ : 100.00 $_
 
 ![Évolution du portefeuille](rapport/evolution.svg)
 
 | | Valeur | Rendement |
 |---|---:|---:|
-| **Robot** | 97.76 $ | -2.24% |
-| Acheter et garder (SPYM) | 100.02 $ | +0.02% |
-| **Écart** | -2.26 $ | |
+| **Robot** | 97.17 $ | -2.83% |
+| Acheter et garder (SPYM) | 100.89 $ | +0.89% |
+| **Écart** | -3.72 $ | |
 
-Liquidités : 50.00 $ · Frais simulés payés : 1.00 $
+Liquidités : 0.92 $ · Frais simulés payés : 2.00 $
 
 **Titres détenus**
 
 | Titre | Quantité | Prix d'achat moyen |
 |---|---:|---:|
 | SCHD | 1.3834 | 35.42 $ |
+| SPYM | 0.5522 | 87.07 $ |
 
 **Dernières transactions**
 
 | Date | Titre | Action | Montant | Raison |
 |---|---|---|---:|---|
+| 2026-12-24 | SPYM | Achat | 48.08 $ | tendance haussière, RSI non suracheté + IA +0.15 |
 | 2026-11-05 | SCHD | Achat | 49.00 $ | tendance haussière, RSI non suracheté + IA +0.15 |
 
 <!-- RAPPORT:FIN -->
