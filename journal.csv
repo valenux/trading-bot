@@ -86,3 +86,6 @@ time,symbol,action,amount_usd,price,rule,ai_score,reason
 2026-12-24T20:48:03+00:00,SPYM,BUY,48.08,87.07,BUY,0.15,"tendance haussière, RSI non suracheté + IA +0.15"
 2026-12-24T20:48:05+00:00,SCHD,HOLD,0.0,34.82,BUY,0.1,"tendance haussière, RSI non suracheté"
 2026-12-24T20:48:05+00:00,QQQM,HOLD,0.0,280.38,SELL,0.0,tendance baissière (prix ou SMA rapide sous SMA lente)
+2026-12-29T00:16:33+00:00,SPYM,HOLD,0.0,86.89,BUY,0.1,"tendance haussière, RSI non suracheté"
+2026-12-29T00:16:34+00:00,SCHD,HOLD,0.0,34.93,BUY,0.15,"tendance haussière, RSI non suracheté"
+2026-12-29T00:16:34+00:00,QQQM,HOLD,0.0,279.49,SELL,0.0,tendance baissière (prix ou SMA rapide sous SMA lente)
